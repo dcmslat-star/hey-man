@@ -1,0 +1,47 @@
+{
+  "version": "",
+  "char": {
+    "vptr": 0,
+    "gid": 8,
+    "manager": 16,
+    "data": 72,
+    "team": 156,
+    "x": 160,
+    "y": 164,
+    "z": 140,
+    "card": 208,
+    "level": 288,
+    "timer": 296
+  },
+  "king": {
+    "hand_ptr": 616,
+    "hand_cap": 624,
+    "hand_size": 628,
+    "queue_ptr": 632,
+    "queue_cap": 640,
+    "queue_size": 644,
+    "played": 736,
+    "levels": 768,
+    "elixir": 864
+  },
+  "hp": {
+    "vptr": 0,
+    "parent": 8,
+    "hp": 16,
+    "max": 20,
+    "shield": 24
+  },
+  "princess_coords": [],
+  "king_coords": [],
+  "scan_ms": 0,
+  "validated": true,
+  "vptr_char_off": 30065008,
+  "vptr_king_off": 30068232,
+  "vptr_hp_off": 30093816,
+  "king_region_start": 136705282985984,
+  "king_region_end": 136705287442432,
+  "hp_region_start": 136708503658496,
+  "hp_region_end": 136708516503552,
+  "char_region_start": 134867757150208,
+  "char_region_end": 134867764752384
+}

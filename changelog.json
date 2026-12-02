@@ -1,0 +1,117 @@
+{
+  "releases": [
+    {
+      "version": "1.7.13",
+      "date": "2026-12-02",
+      "notes": [
+        "Live memory now reads the game's own object manager (libg+0x1DE1C78 -> +0x28 -> +0x90 -> +0x40), so every unit, tower, area effect and projectile is found exactly from the frame it spawns, without a heap scan.",
+        "Every ESP unit box uses the real side (+0x9C), arena position (+0xA0/+0xA4), card id (+0xD0), level, shield and HP (+0x10/+0x14); duplicate objects are deduped by address.",
+        "Tower HP is now exact: tower characters (card 0xFFFFFFFF) are matched by LogicData 35,000,000/35,000,001 and arena y, then poll_towers() overrides the digit reader.",
+        "The local king is chosen by arena position (bottom of the arena) before the hand/queue/GID fallbacks, and an ambiguous frame can no longer copy our own revealed cards into the opponent's list.",
+        "The card table is complete: all 148 ids are derived from the game's own row-ordered logic tables, so new cards are named (26000106 is Ronin) and an even newer id is still detected as card_<id>.",
+        "A built-in debugger records build identity, vtables, kings, elixir, towers and every unit to memdebug/*.jsonl while you play; tools/mem_report.py summarises it."
+      ]
+    },
+    {
+      "version": "1.7.8",
+      "date": "2026-12-01",
+      "notes": [
+        "Fixed the bot casting Vines on its own king tower: the full-elixir cycle was picking spells and dropping them behind the king.",
+        "The cycle now only plays cheap troops; a spell with nothing in it is never spent.",
+        "Vines is now used as a defensive spell (it entangles enemy troops and grounds flyers) instead of being treated as an own-troop spell like Clone or Rage.",
+        "Added a safety gate that blocks every engine - including future external models - from placing any card on our own towers unless a real cluster is already there."
+      ]
+    },
+    {
+      "version": "1.7.7",
+      "date": "2026-12-01",
+      "notes": [
+        "Added a Combat Model card in Control: choose the brain that plays your cards and switch at any time.",
+        "Balanced is the current tuned engine; Turtle defends harder and keeps more elixir, Pressure pushes earlier and prefers the open lane.",
+        "Switching is live and keeps your session, vision, queue and every existing feature untouched; no engine is deleted.",
+        "The Search teacher and Learned policy are listed as coming soon and cannot be selected yet.",
+        "The chosen model is saved with the rest of your settings and shown in the session log on start."
+      ]
+    },
+    {
+      "version": "1.7.6",
+      "date": "2026-12-01",
+      "notes": [
+        "WELCOME TO SVJ now stays centred on the screen instead of sitting over the MuMu launcher window.",
+        "The gold welcome chime now plays: Windows rejects asynchronous playback from memory, so it runs on its own thread instead.",
+        "Licence keys DM'd by the Discord bot redeem in Products and unlock the app fully offline.",
+        "A wrong, tampered or expired key is refused without signing out the licence already active."
+      ]
+    },
+    {
+      "version": "1.7.5",
+      "date": "2026-12-01",
+      "notes": [
+        "Sign-up no longer asks for a licence key: anyone can create a username and password account.",
+        "Licence keys are redeemed in Products, where they are verified once and linked to the account and this PC.",
+        "Every channel except Products is locked and greyed out until an active licence is redeemed; the unlock is instant.",
+        "Added a Sign out button on Products so an account can be switched without hunting through locked pages.",
+        "The manual update-link field is gone: builds are published for everyone and the card updates itself.",
+        "Removed the duplicate Queue mode row - the mode tabs and Queue now are the only queue controls."
+      ]
+    },
+    {
+      "version": "1.7.4",
+      "date": "2026-12-01",
+      "notes": [
+        "The glowing WELCOME TO SVJ animation now plays automatically when the app opens and when a session starts, with a synthesised gold chime.",
+        "The welcome never plays on stop; stopping cuts any animation that is still on screen.",
+        "Auto-report leaves a loss with the results-screen OK (never Play Again), confirms DEFEAT in the battle log, reports the opponent, then re-arms the queue.",
+        "Bot Control no longer shows the enemy elixir estimate.",
+        "Updates: the card auto-checks, shows the installed and latest build, and lists the bundled change log."
+      ]
+    },
+    {
+      "version": "1.7.3",
+      "date": "2026-12-01",
+      "notes": [
+        "Glowing welcome animation over the emulator with gold gradient, halo, shine sweep and twinkles.",
+        "Auto-report rewritten to check the battle log before reporting and to time out instead of blocking the queue.",
+        "Card Cycle keeps the live elixir gauge and every opponent play pictured."
+      ]
+    },
+    {
+      "version": "1.7.2",
+      "date": "2026-12-01",
+      "notes": [
+        "Card Cycle records every opponent play even when the elixir estimate cannot pay for it, with a saved picture.",
+        "Opponent elixir climbs live between frames and drops on each play.",
+        "The bot banks elixir instead of feeding a lone support card and never pours a second card onto an answered push.",
+        "The redundant Queue mode dropdown was removed; the mode tabs and Queue now do the same job."
+      ]
+    },
+    {
+      "version": "1.7.1",
+      "date": "2026-11-30",
+      "notes": [
+        "New Card Cycle tab: opponent hand, next card, elixir history and a picture of every card played.",
+        "Deck switching is detected automatically.",
+        "Server IP and ping stay in the header for the whole match."
+      ]
+    },
+    {
+      "version": "1.7.0",
+      "date": "2026-11-29",
+      "notes": [
+        "Tower HP now reads correctly on the new client in 1v1 and 2v2 with three layouts and an offset search.",
+        "Auto-queue selects all four modes from the Game Modes sheet by icon, one match each.",
+        "The lobby is never closed with Android BACK, so the exit prompt cannot appear.",
+        "Match end waits two seconds of hidden elixir before it counts."
+      ]
+    },
+    {
+      "version": "1.6.3",
+      "date": "2026-11-27",
+      "notes": [
+        "Premium UI pass across every page while keeping every control and id.",
+        "Offline Ed25519 licence keys, saved login and Discord /keys.",
+        "ESP overlay over every detected enemy, including small cards such as skeletons."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+2026-12-01 09:29:39  signup  user=probeuser  plan=default  expires=2026-12-25 06:08  machine=9a534870  key=KEYA-****-****-UuYD
+2026-12-01 09:29:40  login   user=probeuser  plan=default  expires=2026-12-25 06:08  machine=9a534870  key=KEYA-****-****-UuYD
+2026-12-01 10:04:02  signup  user=signedprobe  plan=pro  expires=2026-12-31 10:03  machine=9a534870  key=CRBO-****-****-VLDw
+2026-12-01 10:04:04  login   user=signedprobe  plan=pro  expires=2026-12-31 10:03  machine=9a534870  key=CRBO-****-****-VLDw
+2026-12-01 10:04:05  login   user=signedprobe  plan=pro  expires=2026-12-31 10:03  machine=9a534870  key=CRBO-****-****-VLDw
+2026-12-01 10:16:42  signup  user=nokeyprobe  plan=pro  expires=2026-12-31 10:03  machine=9a534870  key=CRBO-****-****-0SDQ
+2026-12-01 10:16:43  login   user=nokeyprobe  plan=pro  expires=2026-12-31 10:03  machine=9a534870  key=CRBO-****-****-0SDQ
+2026-12-01 10:20:04  signup  user=renewuser  plan=pro  expires=2026-12-31 10:20  machine=9a534870  key=CRBO-****-****-gZBQ
+2026-12-01 10:20:06  renew   user=renewuser  plan=pro  expires=2026-12-31 10:20  machine=9a534870  key=CRBO-****-****-qMCQ
+2026-12-01 10:20:07  login   user=renewuser  plan=pro  expires=2026-12-31 10:20  machine=9a534870  key=CRBO-****-****-qMCQ
+2026-12-01 10:20:30  signup  user=renewuser  plan=pro  expires=2026-12-31 10:20  machine=9a534870  key=CRBO-****-****-KIAA
+2026-12-01 10:20:32  renew   user=renewuser  plan=pro  expires=2026-12-31 10:20  machine=9a534870  key=CRBO-****-****-M8AA
+2026-12-01 10:20:33  login   user=renewuser  plan=pro  expires=2026-12-31 10:20  machine=9a534870  key=CRBO-****-****-M8AA
+2026-12-01 10:22:43  signup  user=renewuser  plan=pro  expires=2026-12-31 10:22  machine=9a534870  key=CRBO-****-****-6KDw
+2026-12-01 10:22:46  renew   user=renewuser  plan=pro  expires=2026-12-31 10:22  machine=9a534870  key=CRBO-****-****-BDCw
+2026-12-01 10:22:47  login   user=renewuser  plan=pro  expires=2026-12-31 10:22  machine=9a534870  key=CRBO-****-****-BDCw
+2026-12-01 11:13:15  signup  user=alice  plan=default  expires=2027-01-01 00:00  machine=9a534870  key=GOOD-****-****-0001
+2026-12-01 11:13:15  login   user=alice  plan=default  expires=2027-01-01 00:00  machine=9a534870  key=GOOD-****-****-0001
+2026-12-01 14:53:15  signup  user=dmtest  plan=-  expires=-  machine=9a534870  key=-
+2026-12-01 14:53:16  redeem  user=dmtest  plan=pro  expires=2026-12-31 14:53  machine=9a534870  key=CRBO-****-****-LSDQ
